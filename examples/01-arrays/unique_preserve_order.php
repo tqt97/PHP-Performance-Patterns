@@ -32,4 +32,3 @@ foreach ($values as $value) {
 var_export($unique);
 echo PHP_EOL;
 // Kết quả mong đợi: [3, '3', 2, 'x'].
-

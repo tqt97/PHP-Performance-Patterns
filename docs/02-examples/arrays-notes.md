@@ -74,4 +74,3 @@ Mỗi mục bổ sung lưu ý ngoài comment trong code. Danh sách chạy: [exa
 - Batch size CLI phải là integer dương; batch cuối có thể ngắn.
 - `count($chunk)` với array là O(1) cho mỗi ID, nên không làm vòng lặp O(n²). Xem [function costs](function-costs-in-loops.md).
 - Chỉ đảm bảo bộ nhớ của chunk; nếu callback tích lũy output, RAM vẫn tăng theo output.
-
